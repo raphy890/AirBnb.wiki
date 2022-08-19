@@ -1,7 +1,0 @@
-[README-deploy.md](https://github.com/raphy890/AirBnb/files/9385667/README-deploy.md)
-[README-frontend-phase-0.md](https://github.com/raphy890/AirBnb/files/9385668/README-frontend-phase-0.md)
-[README-frontend-phase-1.md](https://github.com/raphy890/AirBnb/files/9385669/README-frontend-phase-1.md)
-[README-frontend-phase-2.md](https://github.com/raphy890/AirBnb/files/9385670/README-frontend-phase-2.md)
-[README-frontend-phase-3.md](https://github.com/raphy890/AirBnb/files/9385671/README-frontend-phase-3.md)
-[README-frontend-phase-bonus.md](https://github.com/raphy890/AirBnb/files/9385672/README-frontend-phase-bonus.md)
-[README-frontend.md](https://github.com/raphy890/AirBnb/files/9385673/README-frontend.md)
